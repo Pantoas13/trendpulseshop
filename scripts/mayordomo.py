@@ -38,7 +38,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 TAG = "trendpulsesho-21"
 BASE = "https://pantoas13.github.io/trendpulseshop/"
 NETLIFY = "https://trendpulseshop-es.netlify.app/"
-MARCA = "CompraFaro"
+MARCA = "TrendPulseShop"
 CLAVE_INDEXNOW = "1ffa39a9d60bb4af3ddbba97ff9d9ecf"
 
 CATALOGO = ROOT / "redesign" / "catalog.json"
@@ -158,7 +158,7 @@ CABECERA = """<!doctype html>
 <meta name="theme-color" content="#003cff"><link rel="icon" href="../redesign/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{marca} · Novedades" href="../feed.xml">
 {jsonld}<link rel="stylesheet" href="top.css">
-</head><body>
+<link rel="stylesheet" href="../marca/diseno.css"><script data-goatcounter="https://trendpulseshop.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body>
 <div class="ribbon">{marca} · Descubre buenas compras · Compra en Amazon.es</div>
 <header><div class="w"><a class="logo" href="../"><span aria-hidden="true">↗</span>{marca}</a><nav aria-label="Secciones"><a href="../">Catálogo</a><a href="./">Rankings</a><a href="../buscador-regalos.html">Ideas de regalo</a><a href="../guias.html">Guías</a></nav></div></header>
 <main class="w">
@@ -436,7 +436,7 @@ def revisar_web():
 
 def responde(url):
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "MayordomoCompraFaro/1.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "MayordomoTrendPulseShop/1.0"})
         with urllib.request.urlopen(req, timeout=25) as r:
             return r.status, r.read(400000).decode("utf-8", "ignore")
     except urllib.error.HTTPError as err:

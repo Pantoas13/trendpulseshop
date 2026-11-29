@@ -1,0 +1,73 @@
+/* Páginas de producto propias (guías y recetarios digitales vendidos en Hotmart).
+   Estilo propio mínimo: colores, letras, botones y tarjetas vienen de ../marca/diseno.css, que se carga después. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:hidden}
+img{max-width:100%;height:auto}
+.w{max-width:960px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--tp-ink);color:var(--tp-bg);padding:12px 16px;border-radius:10px;z-index:30}
+.skip:focus{left:16px}
+
+/* Cabecera */
+body > header{position:sticky;top:0;z-index:20}
+body > header .w{display:flex;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;white-space:nowrap}
+.logo .pulse{display:inline-grid;place-items:center;width:34px;height:34px}
+body > header nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+body > header nav a{text-decoration:none;font-weight:600;font-size:14px;padding:0 10px;border-radius:999px}
+body > header nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+
+/* Migas */
+.crumb{font-size:14px;color:var(--tp-muted);margin:18px 0 0}
+.crumb a{color:var(--tp-ink)}
+
+/* Cabecera del producto */
+.ficha{display:grid;grid-template-columns:1fr;gap:24px;padding:20px 0 8px}
+.ficha h1{font-size:clamp(30px,7.6vw,52px);margin:10px 0 14px}
+.ficha .lead{font-size:18px;margin:0 0 20px;max-width:60ch}
+.cubierta{border-radius:var(--tp-radius);background:var(--tp-ink);color:var(--tp-bg);padding:28px 24px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;min-height:220px}
+.cubierta .tipo{font:700 12px/1.2 var(--tp-body);letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--tp-bg) 75%,var(--tp-ink))}
+.cubierta .nombre{font:800 clamp(26px,6vw,38px)/1.05 var(--tp-head);letter-spacing:-.02em;color:var(--tp-bg);margin:0}
+.cubierta .sub{color:color-mix(in srgb,var(--tp-bg) 80%,var(--tp-ink));margin:0;font-size:15px}
+.compra{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.precio{font:800 28px/1 var(--tp-head);font-variant-numeric:tabular-nums}
+.precio small{font:500 13px var(--tp-body);color:var(--tp-muted);margin-left:4px}
+.compra .btn{font-size:16px;padding:14px 24px;min-height:48px}
+.btn[data-falta-enlace]{background:var(--tp-soft);color:var(--tp-ink);border-color:var(--tp-line);cursor:default}
+.btn[data-falta-enlace]:hover{background:var(--tp-soft);color:var(--tp-ink);border-color:var(--tp-line)}
+.confianza{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--tp-muted);font-size:14px}
+.confianza li::before{content:"✓";color:var(--tp-ink);font-weight:700;margin-right:6px}
+
+/* Secciones */
+section.bloque{margin:40px 0}
+section.bloque h2{font-size:clamp(24px,5vw,32px);margin:0 0 16px}
+.incluye{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr;gap:12px}
+.incluye li{background:var(--tp-surface);border:1px solid var(--tp-line);border-radius:var(--tp-radius);padding:16px 18px 16px 48px;position:relative;font-weight:500}
+.incluye li::before{content:"";position:absolute;left:18px;top:21px;width:14px;height:8px;border-left:2.5px solid var(--tp-accent);border-bottom:2.5px solid var(--tp-accent);transform:rotate(-45deg)}
+.aviso{border-left:3px solid var(--tp-accent);background:var(--tp-accent-soft);color:var(--tp-ink);padding:14px 16px;border-radius:0 var(--tp-radius-sm) var(--tp-radius-sm) 0;margin:24px 0}
+.faq details{background:var(--tp-surface);border:1px solid var(--tp-line);border-radius:var(--tp-radius-sm);margin:10px 0}
+.faq summary{cursor:pointer;font-weight:600;padding:12px 16px;min-height:44px;display:flex;align-items:center}
+.faq details p{margin:0;padding:0 16px 14px;color:var(--tp-muted)}
+.cierre{background:var(--tp-surface);border:1px solid var(--tp-line);border-radius:var(--tp-radius);padding:24px;margin:40px 0}
+.cierre h2{margin-top:0}
+
+/* Lista de productos */
+.lista{display:grid;grid-template-columns:1fr;gap:16px;margin:24px 0 40px}
+.lista .card{display:flex;flex-direction:column;gap:8px;padding:22px;text-decoration:none;color:var(--tp-ink)}
+.lista .card .tipo{font:700 12px/1.2 var(--tp-body);letter-spacing:.12em;text-transform:uppercase;color:var(--tp-accent)}
+.lista .card h2{font-size:22px;margin:0}
+.lista .card p{margin:0;color:var(--tp-muted)}
+.lista .card .fila{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px;flex-wrap:wrap}
+.lista .card .fila b{font:800 20px var(--tp-head);font-variant-numeric:tabular-nums}
+.lista .card .ver{gap:6px;font-weight:600;text-decoration:underline;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center}
+
+body > footer{margin-top:48px;padding:28px 0 40px;font-size:14px}
+body > footer .w{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+body > footer p{flex-basis:100%;margin:0 0 6px}
+
+@media (min-width:760px){
+  .ficha{grid-template-columns:1.4fr 1fr;align-items:center;padding-top:36px}
+  .cubierta{min-height:320px}
+  .incluye{grid-template-columns:1fr 1fr}
+  .lista{grid-template-columns:1fr 1fr}
+}
