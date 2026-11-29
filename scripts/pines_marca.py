@@ -3,7 +3,8 @@
     python3 scripts/pines_marca.py            # genera todos en promo/ig/
     python3 scripts/pines_marca.py gta6       # solo uno
 
-Usa las fuentes y colores de marca/diseno.css. Sin fotos ni logotipos de terceros.
+Diseño: titular en azul de marca, mosaico de 4 fotos y botón. Las fotos son de img/tipos/ y SOLO con
+licencia CC0 (no exigen cita), y el pin dice "Imágenes ilustrativas". Sin logotipos ni capturas de terceros.
 """
 import html
 import sys
@@ -11,41 +12,45 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "promo" / "ig"
+FOTOS = RAIZ / "img" / "tipos"
+# fotos con licencia CC0 según creditos-imagenes.html
+CC0 = {"mando-1", "mando-2", "mando-3", "auriculares-1", "auriculares-2", "auriculares-3", "monitor-1", "monitor-2",
+       "portatil-1", "portatil-2", "oficina-1", "oficina-2", "pc-1"}
 
 PINES = {
+    "gta6": {
+        "eyebrow": "GUÍA PARA JUGADORES · PS5 Y XBOX",
+        "titulo": "GTA 6: qué<br>necesitas",
+        "fotos": [("mando-3", "Mando"), ("auriculares-1", "Cascos"), ("pc-1", "Setup"), ("mando-2", "Accesorios")],
+        "sub": "10 ideas de lo más vendido en Amazon.es",
+        "boton": "Ver la guía →",
+    },
     "gamers_tps_1": {
         "eyebrow": "GUÍA DE REGALOS · NAVIDAD",
         "titulo": "Regalos<br>para gamers",
-        "sub": "13 ideas de lo más vendido en Amazon.es, según su consola o su PC",
-        "chips": [("CONSOLA", "Switch 2"), ("CONSOLA", "PS5 · Xbox"), ("PC", "Ratón · teclado"), ("SETUP", "Monitor · LED")],
+        "fotos": [("mando-2", "Mandos"), ("auriculares-1", "Auriculares"), ("pc-1", "Teclado y ratón"), ("monitor-1", "Monitor")],
+        "sub": "13 ideas según su consola o su PC",
         "boton": "Ver la guía →",
     },
     "gamers_tps_2": {
         "eyebrow": "ANTES DE REGALAR",
         "titulo": "¿Regalo para<br>un gamer?",
-        "sub": "Primero mira dónde juega. Luego elige en nuestra guía de 13 ideas.",
-        "chips": [("PASO 1", "Mandos"), ("PASO 2", "Ratón y cascos"), ("PASO 3", "Monitor y SSD"), ("EXTRA", "Tarjeta regalo")],
+        "fotos": [("mando-3", "Xbox"), ("mando-1", "PlayStation"), ("auriculares-2", "Cascos"), ("monitor-2", "PC")],
+        "sub": "Mira dónde juega y elige entre 13 ideas",
         "boton": "13 ideas →",
-    },
-    "gta6": {
-        "eyebrow": "GUÍA PARA JUGADORES · PS5 Y XBOX",
-        "titulo": "GTA 6: qué<br>necesitas",
-        "sub": "Mandos, cascos y espacio para instalarlo, de lo más vendido en Amazon.es",
-        "chips": [("MANDO", "PS5 · Xbox"), ("CASCOS", "Con o sin cable"), ("ESPACIO", "SSD interno o USB"), ("GRABAR", "Capturadora 4K")],
-        "boton": "Ver la guía →",
     },
     "teletrabajo_tps_1": {
         "eyebrow": "GUÍA DE REGALOS · NAVIDAD",
-        "titulo": "Regalos para<br>quien teletrabaja",
-        "sub": "12 ideas para su despacho en casa, de lo más vendido en Amazon.es",
-        "chips": [("PANTALLA", "Monitor 23,8\""), ("POSTURA", "Soporte portátil"), ("REUNIONES", "Webcam 1080p"), ("CONCENTRACIÓN", "Cascos con ANC")],
+        "titulo": "Regalos para<br>teletrabajar",
+        "fotos": [("monitor-1", "Monitor"), ("portatil-2", "Soporte"), ("auriculares-2", "Cascos"), ("oficina-1", "Agenda")],
+        "sub": "12 ideas para un despacho en casa mejor",
         "boton": "Ver la guía →",
     },
     "teletrabajo_tps_2": {
         "eyebrow": "IDEAS PARA EL DESPACHO",
         "titulo": "¿Trabaja<br>desde casa?",
-        "sub": "Regálale un despacho mejor: 12 ideas de lo más vendido en Amazon.es",
-        "chips": [("ESCRITORIO", "Teclado y ratón"), ("CONEXIONES", "Hub USB-C"), ("ENERGÍA", "Cargador USB-C"), ("ORGANIZAR", "Agenda y pizarra")],
+        "fotos": [("pc-1", "Teclado y ratón"), ("portatil-1", "Portátil"), ("monitor-2", "Pantalla"), ("oficina-2", "Organizar")],
+        "sub": "Regálale un despacho mejor: 12 ideas",
         "boton": "12 ideas →",
     },
 }
@@ -54,29 +59,34 @@ PLANTILLA = """<!doctype html><html lang="es"><head><meta charset="utf-8"><style
 @font-face{{font-family:B;font-weight:800;src:url({f}/bricolage-grotesque-latin-800-normal.woff2)}}
 @font-face{{font-family:I;font-weight:500;src:url({f}/inter-latin-500-normal.woff2)}}
 @font-face{{font-family:I;font-weight:700;src:url({f}/inter-latin-700-normal.woff2)}}
-*{{box-sizing:border-box;margin:0}}body{{width:1000px;height:1500px;background:#F6F3EE;font-family:I,sans-serif;color:#15171C;overflow:hidden}}
-.top{{height:760px;background:#0A3DFF;color:#fff;padding:80px;position:relative;overflow:hidden}}
-.logo{{display:flex;align-items:center;gap:18px;font:800 40px B}}.logo i{{width:62px;height:62px;border-radius:14px;background:#fff;display:grid;place-items:center}}
-.eb{{margin-top:70px;font:700 28px I;letter-spacing:6px;opacity:.85}}
-h1{{margin-top:26px;font:800 132px/1.0 B;letter-spacing:-3px}}
-.pad{{position:absolute;right:-60px;bottom:-60px;width:430px;height:260px;border:22px solid rgba(255,255,255,.22);border-radius:130px}}
-.bot{{padding:70px 80px}}.sub{{font:800 46px/1.25 B;letter-spacing:-.5px}}
-.chips{{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:50px}}
-.chip{{background:#fff;border:3px solid #E4DED3;border-radius:22px;padding:24px 30px}}.chip b{{display:block;color:#0A3DFF;font:700 22px I;letter-spacing:4px}}.chip span{{font:700 34px I}}
-.pie{{position:absolute;left:80px;right:80px;bottom:60px;display:flex;justify-content:space-between;align-items:center}}
-.pie p{{color:#5B6170;font:500 26px/1.35 I}}.btn{{background:#15171C;color:#fff;font:700 32px I;padding:24px 34px;border-radius:16px}}
+*{{box-sizing:border-box;margin:0}}body{{width:1000px;height:1500px;background:#0A3DFF;font-family:I,sans-serif;overflow:hidden;position:relative}}
+.top{{padding:64px 64px 0;color:#fff}}
+.logo{{display:flex;align-items:center;gap:16px;font:800 36px B}}.logo i{{width:56px;height:56px;border-radius:13px;background:#fff;display:grid;place-items:center}}
+.eb{{margin-top:44px;font:700 25px I;letter-spacing:5px;opacity:.85}}
+h1{{margin-top:18px;font:800 118px/1.0 B;letter-spacing:-3px}}
+.grid{{position:absolute;left:40px;right:40px;top:560px;display:grid;grid-template-columns:1fr 1fr;gap:20px}}
+.t{{position:relative;height:345px;border-radius:26px;overflow:hidden;background:#15171C}}
+.t img{{width:100%;height:100%;object-fit:cover;display:block}}
+.t span{{position:absolute;left:18px;bottom:18px;background:#fff;color:#15171C;font:700 30px I;padding:10px 20px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}}
+.pie{{position:absolute;left:0;right:0;bottom:0;height:200px;background:#F6F3EE;padding:34px 40px;display:flex;justify-content:space-between;align-items:center;gap:24px}}
+.pie .s{{font:800 38px/1.15 B;color:#15171C;max-width:520px}}.pie small{{display:block;margin-top:10px;font:500 21px I;color:#5B6170}}
+.btn{{background:#E8501E;color:#fff;font:700 34px I;padding:26px 34px;border-radius:18px;white-space:nowrap}}
 </style></head><body>
-<div class="top"><div class="logo"><i><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A3DFF" stroke-width="3.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></i>TrendPulseShop</div>
-<p class="eb">{eyebrow}</p><h1>{titulo}</h1><div class="pad"></div></div>
-<div class="bot"><p class="sub">{sub}</p><div class="chips">{chips}</div></div>
-<div class="pie"><p>Precio de hoy en Amazon<br>#publicidad</p><span class="btn">{boton}</span></div>
+<div class="top"><div class="logo"><i><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0A3DFF" stroke-width="3.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></i>TrendPulseShop</div>
+<p class="eb">{eyebrow}</p><h1>{titulo}</h1></div>
+<div class="grid">{tiles}</div>
+<div class="pie"><div><p class="s">{sub}</p><small>Imágenes ilustrativas · Precio de hoy en Amazon · #publicidad</small></div><span class="btn">{boton}</span></div>
 </body></html>"""
 
 
 def html_pin(datos):
-    chips = "".join(f'<div class="chip"><b>{html.escape(a)}</b><span>{html.escape(b)}</span></div>' for a, b in datos["chips"])
+    for foto, _ in datos["fotos"]:
+        if foto not in CC0:
+            raise ValueError(f"{foto}: solo se usan fotos CC0 en los pines")
+    tiles = "".join(f'<div class="t"><img src="{(FOTOS / (foto + ".webp")).as_uri()}" alt=""><span>{html.escape(et)}</span></div>'
+                    for foto, et in datos["fotos"])
     return PLANTILLA.format(f=(RAIZ / "marca" / "fuentes").as_uri(), eyebrow=html.escape(datos["eyebrow"]),
-                            titulo=datos["titulo"], sub=html.escape(datos["sub"]), chips=chips,
+                            titulo=datos["titulo"], tiles=tiles, sub=html.escape(datos["sub"]),
                             boton=html.escape(datos["boton"]))
 
 
@@ -90,7 +100,7 @@ def generar(nombres):
             tmp = SALIDA / f".pin_{n}.html"
             tmp.write_text(html_pin(PINES[n]), encoding="utf-8")
             pag.goto(tmp.as_uri())
-            pag.wait_for_timeout(300)
+            pag.wait_for_timeout(400)
             pag.screenshot(path=str(SALIDA / f"pin_{n}.png"))
             tmp.unlink()
             print("creado", SALIDA / f"pin_{n}.png")
