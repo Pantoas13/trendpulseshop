@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 29 de noviembre de 2026 · Jornada n.º 15
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Mascotas · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-11-29-top-mascotas.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/mascotas.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 15 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 67 páginas y 1073 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: guía «Finanzas Personales Sin Estrés»
+
 ## 28 de noviembre de 2026 · Jornada n.º 14
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Electrodomésticos · Amazon España (noviembre 2026)

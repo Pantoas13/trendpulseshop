@@ -1,5 +1,5 @@
 {
- "jornadas": 14,
+ "jornadas": 15,
  "entradas": [
   {
    "tipo": "ranking",
@@ -168,6 +168,18 @@
    "n": 13,
    "id": "mayordomo-2026-11-28-electrodomesticos",
    "imagen": "pins/auto/2026-11-28-top-electrodomesticos.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Mascotas",
+   "titulo": "Los 10 más vendidos en Mascotas · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Mascotas en Amazon España: Amazon Basics Bolsas de basura…, By Amazon Arena Prémium de…, GOURMET Gold Mousse y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #mascotas",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/mascotas.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-11-29",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/mascotas.html",
+   "fecha": "2026-11-29",
+   "n": 14,
+   "id": "mayordomo-2026-11-29-mascotas",
+   "imagen": "pins/auto/2026-11-29-top-mascotas.png"
   }
  ]
 }
