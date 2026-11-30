@@ -1,5 +1,5 @@
 {
- "jornadas": 15,
+ "jornadas": 16,
  "entradas": [
   {
    "tipo": "ranking",
@@ -180,6 +180,18 @@
    "n": 14,
    "id": "mayordomo-2026-11-29-mascotas",
    "imagen": "pins/auto/2026-11-29-top-mascotas.png"
+  },
+  {
+   "tipo": "guia",
+   "nombre": "Finanzas Personales Sin Estrés",
+   "titulo": "Finanzas Personales Sin Estrés · Guía digital en español",
+   "texto": "Del presupuesto a tus primeras inversiones, paso a paso. Guía digital en PDF de la colección TrendPulseShop: dinero. Material educativo, sin promesas de resultados. #guiadigital #aprender",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/guias.html?g=finanzas-sin-estres&utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-11-30",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/guias.html",
+   "fecha": "2026-11-30",
+   "n": 15,
+   "id": "mayordomo-2026-11-30-finanzas-personales-sin-estres",
+   "imagen": "pins/auto/2026-11-30-guia-finanzas-sin-estres.png"
   }
  ]
 }
