@@ -1,5 +1,5 @@
 {
- "jornadas": 16,
+ "jornadas": 17,
  "entradas": [
   {
    "tipo": "ranking",
@@ -192,6 +192,18 @@
    "n": 15,
    "id": "mayordomo-2026-11-30-finanzas-personales-sin-estres",
    "imagen": "pins/auto/2026-11-30-guia-finanzas-sin-estres.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Moda",
+   "titulo": "Los 10 más vendidos en Moda · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Moda en Amazon España: Puma 231011001, Calcetines Unisex…, Búfalo - Spray Impermeabilizante…, Skechers Mujer Graceful Get… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #moda",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/moda.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-02",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/moda.html",
+   "fecha": "2026-12-02",
+   "n": 16,
+   "id": "mayordomo-2026-12-02-moda",
+   "imagen": "pins/auto/2026-12-02-top-moda.png"
   }
  ]
 }
