@@ -1,5 +1,5 @@
 {
- "jornadas": 17,
+ "jornadas": 18,
  "entradas": [
   {
    "tipo": "ranking",
@@ -204,6 +204,18 @@
    "n": 16,
    "id": "mayordomo-2026-12-02-moda",
    "imagen": "pins/auto/2026-12-02-top-moda.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Bebé",
+   "titulo": "Los 10 más vendidos en Bebé · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Bebé en Amazon España: Dodot Pañales Bebé Sensitive, Dodot Toallitas Pure Aqua Para…, WaterWipes Sensitive+ Newborn &… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #bebe",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/bebe.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-03",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/bebe.html",
+   "fecha": "2026-12-03",
+   "n": 17,
+   "id": "mayordomo-2026-12-03-bebe",
+   "imagen": "pins/auto/2026-12-03-top-bebe.png"
   }
  ]
 }
