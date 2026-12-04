@@ -1,5 +1,5 @@
 {
- "jornadas": 18,
+ "jornadas": 19,
  "entradas": [
   {
    "tipo": "ranking",
@@ -216,6 +216,18 @@
    "n": 17,
    "id": "mayordomo-2026-12-03-bebe",
    "imagen": "pins/auto/2026-12-03-top-bebe.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Informática",
+   "titulo": "Los 10 más vendidos en Informática · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Informática en Amazon España: PHILIPS 27E1N1100A Monitor 27…, TP-Link RE330 - Repetidor WiFi 5…, SANDISK Ultra Dual Drive Go y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #informatica",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/informatica.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-04",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/informatica.html",
+   "fecha": "2026-12-04",
+   "n": 18,
+   "id": "mayordomo-2026-12-04-informatica",
+   "imagen": "pins/auto/2026-12-04-top-informatica.png"
   }
  ]
 }

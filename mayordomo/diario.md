@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 4 de diciembre de 2026 · Jornada n.º 19
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Informática · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-04-top-informatica.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/informatica.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 19 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 68 páginas y 1085 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: guía «Inversión Inteligente: Tu Primer Portafolio»
+
 ## 3 de diciembre de 2026 · Jornada n.º 18
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Bebé · Amazon España (noviembre 2026)
