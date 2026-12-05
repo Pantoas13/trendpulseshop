@@ -1,5 +1,5 @@
 {
- "jornadas": 19,
+ "jornadas": 20,
  "entradas": [
   {
    "tipo": "ranking",
@@ -228,6 +228,18 @@
    "n": 18,
    "id": "mayordomo-2026-12-04-informatica",
    "imagen": "pins/auto/2026-12-04-top-informatica.png"
+  },
+  {
+   "tipo": "guia",
+   "nombre": "Inversión Inteligente: Tu Primer Portafolio",
+   "titulo": "Inversión Inteligente: Tu Primer Portafolio · Guía digital en español",
+   "texto": "Fondos indexados, ETF y cómo repartir tu dinero sin humo. Guía digital en PDF de la colección TrendPulseShop: dinero. Material educativo, sin promesas de resultados. #guiadigital #aprender",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/guias.html?g=inversion-inteligente&utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-05",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/guias.html",
+   "fecha": "2026-12-05",
+   "n": 19,
+   "id": "mayordomo-2026-12-05-inversion-inteligente-tu-primer-portafolio",
+   "imagen": "pins/auto/2026-12-05-guia-inversion-inteligente.png"
   }
  ]
 }

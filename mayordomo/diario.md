@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 5 de diciembre de 2026 · Jornada n.º 20
+
+- 📌 **Pin del día** (guia): Inversión Inteligente: Tu Primer Portafolio · Guía digital en español
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-05-guia-inversion-inteligente.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/guias.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 20 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 68 páginas y 1085 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: ranking de TV y home cinema
+
 ## 4 de diciembre de 2026 · Jornada n.º 19
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Informática · Amazon España (noviembre 2026)
