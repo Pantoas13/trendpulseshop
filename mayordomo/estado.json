@@ -1,5 +1,5 @@
 {
- "jornadas": 20,
+ "jornadas": 21,
  "entradas": [
   {
    "tipo": "ranking",
@@ -240,6 +240,18 @@
    "n": 19,
    "id": "mayordomo-2026-12-05-inversion-inteligente-tu-primer-portafolio",
    "imagen": "pins/auto/2026-12-05-guia-inversion-inteligente.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "TV y home cinema",
+   "titulo": "Los 10 más vendidos en TV y home cinema · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en TV y home cinema en Amazon España: Para Mando Samsung Smart TV, PERLESMITH Soporte TV Pared…, INIU Cable USB C y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #tvyhomecinema",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/tv-y-home-cinema.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-06",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/tv-y-home-cinema.html",
+   "fecha": "2026-12-06",
+   "n": 20,
+   "id": "mayordomo-2026-12-06-tv-y-home-cinema",
+   "imagen": "pins/auto/2026-12-06-top-tv-y-home-cinema.png"
   }
  ]
 }
