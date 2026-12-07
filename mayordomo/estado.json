@@ -1,5 +1,5 @@
 {
- "jornadas": 21,
+ "jornadas": 22,
  "entradas": [
   {
    "tipo": "ranking",
@@ -252,6 +252,18 @@
    "n": 20,
    "id": "mayordomo-2026-12-06-tv-y-home-cinema",
    "imagen": "pins/auto/2026-12-06-top-tv-y-home-cinema.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Iluminación",
+   "titulo": "Los 10 más vendidos en Iluminación · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Iluminación en Amazon España: Proyector Navidad Mágico Luz…, LQWELL Lámpara de techo LED Ultra…, HOVVIDA Tira LED 1x10m y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #iluminacion",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/iluminacion.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-07",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/iluminacion.html",
+   "fecha": "2026-12-07",
+   "n": 21,
+   "id": "mayordomo-2026-12-07-iluminacion",
+   "imagen": "pins/auto/2026-12-07-top-iluminacion.png"
   }
  ]
 }
