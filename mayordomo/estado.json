@@ -1,5 +1,5 @@
 {
- "jornadas": 22,
+ "jornadas": 23,
  "entradas": [
   {
    "tipo": "ranking",
@@ -264,6 +264,18 @@
    "n": 21,
    "id": "mayordomo-2026-12-07-iluminacion",
    "imagen": "pins/auto/2026-12-07-top-iluminacion.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Coche y moto",
+   "titulo": "Los 10 más vendidos en Coche y moto · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Coche y moto en Amazon España: Rain-X Limpiaparabrisas Coche…, COFIT Guantes de Moto, Maizjok® Funda Moto Impermeable y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #cocheymoto",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/coche-y-moto.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-08",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/coche-y-moto.html",
+   "fecha": "2026-12-08",
+   "n": 22,
+   "id": "mayordomo-2026-12-08-coche-y-moto",
+   "imagen": "pins/auto/2026-12-08-top-coche-y-moto.png"
   }
  ]
 }
