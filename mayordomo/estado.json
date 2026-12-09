@@ -1,5 +1,5 @@
 {
- "jornadas": 23,
+ "jornadas": 24,
  "entradas": [
   {
    "tipo": "ranking",
@@ -276,6 +276,18 @@
    "n": 22,
    "id": "mayordomo-2026-12-08-coche-y-moto",
    "imagen": "pins/auto/2026-12-08-top-coche-y-moto.png"
+  },
+  {
+   "tipo": "guia",
+   "nombre": "Freelance desde Cero",
+   "titulo": "Freelance desde Cero · Guía digital en español",
+   "texto": "Consigue tu primer cliente en 30 días, aunque no tengas experiencia. Guía digital en PDF de la colección TrendPulseShop: ingresos extra. Material educativo, sin promesas de resultados. #guiadigital #aprender",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/guias.html?g=freelance-desde-cero&utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-09",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/guias.html",
+   "fecha": "2026-12-09",
+   "n": 23,
+   "id": "mayordomo-2026-12-09-freelance-desde-cero",
+   "imagen": "pins/auto/2026-12-09-guia-freelance-desde-cero.png"
   }
  ]
 }
