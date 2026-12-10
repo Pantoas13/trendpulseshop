@@ -1,5 +1,5 @@
 {
- "jornadas": 24,
+ "jornadas": 25,
  "entradas": [
   {
    "tipo": "ranking",
@@ -288,6 +288,18 @@
    "n": 23,
    "id": "mayordomo-2026-12-09-freelance-desde-cero",
    "imagen": "pins/auto/2026-12-09-guia-freelance-desde-cero.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Portátiles",
+   "titulo": "Los 10 más vendidos en Portátiles · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Portátiles en Amazon España: Apple MacBook Air de 13,6 Pulgadas…, Apple MacBook Neo de 13 Pulgadas…, Lenovo IdeaPad Slim 5 Gen 10 y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #portatiles",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/portatiles.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-10",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/portatiles.html",
+   "fecha": "2026-12-10",
+   "n": 24,
+   "id": "mayordomo-2026-12-10-portatiles",
+   "imagen": "pins/auto/2026-12-10-top-portatiles.png"
   }
  ]
 }

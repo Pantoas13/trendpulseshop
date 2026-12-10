@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 10 de diciembre de 2026 · Jornada n.º 25
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Portátiles · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-10-top-portatiles.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/portatiles.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 25 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 69 páginas y 1097 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: ranking de Salud
+
 ## 9 de diciembre de 2026 · Jornada n.º 24
 
 - 📌 **Pin del día** (guia): Freelance desde Cero · Guía digital en español
