@@ -1,5 +1,5 @@
 {
- "jornadas": 25,
+ "jornadas": 26,
  "entradas": [
   {
    "tipo": "ranking",
@@ -300,6 +300,18 @@
    "n": 24,
    "id": "mayordomo-2026-12-10-portatiles",
    "imagen": "pins/auto/2026-12-10-top-portatiles.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Salud",
+   "titulo": "Los 10 más vendidos en Salud · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Salud en Amazon España: Healthy Fusion Whey Protein, Citrato de Magnesio 1545mg +…, HSN Creatina Monohidrato en Polvo y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #salud",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/salud.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-11",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/salud.html",
+   "fecha": "2026-12-11",
+   "n": 25,
+   "id": "mayordomo-2026-12-11-salud",
+   "imagen": "pins/auto/2026-12-11-top-salud.png"
   }
  ]
 }
