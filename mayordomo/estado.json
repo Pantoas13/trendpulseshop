@@ -1,5 +1,5 @@
 {
- "jornadas": 26,
+ "jornadas": 27,
  "entradas": [
   {
    "tipo": "ranking",
@@ -312,6 +312,18 @@
    "n": 25,
    "id": "mayordomo-2026-12-11-salud",
    "imagen": "pins/auto/2026-12-11-top-salud.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Almacenamiento",
+   "titulo": "Los 10 más vendidos en Almacenamiento · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Almacenamiento en Amazon España: SanDisk 128GB Ultra Go Tarjeta…, SanDisk High Endurance 128 GB…, SanDisk 128GB Extreme Go Tarjeta… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #almacenamiento",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/almacenamiento.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-12",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/almacenamiento.html",
+   "fecha": "2026-12-12",
+   "n": 26,
+   "id": "mayordomo-2026-12-12-almacenamiento",
+   "imagen": "pins/auto/2026-12-12-top-almacenamiento.png"
   }
  ]
 }
