@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 13 de diciembre de 2026 · Jornada n.º 28
+
+- 📌 **Pin del día** (guia): Cómo Ganar Dinero con tu Moto · Guía digital en español
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-13-guia-ganar-dinero-con-tu-moto.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/guias.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 28 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 69 páginas y 1097 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: ranking de Oficina
+
 ## 12 de diciembre de 2026 · Jornada n.º 27
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Almacenamiento · Amazon España (noviembre 2026)

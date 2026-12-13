@@ -1,5 +1,5 @@
 {
- "jornadas": 27,
+ "jornadas": 28,
  "entradas": [
   {
    "tipo": "ranking",
@@ -324,6 +324,18 @@
    "n": 26,
    "id": "mayordomo-2026-12-12-almacenamiento",
    "imagen": "pins/auto/2026-12-12-top-almacenamiento.png"
+  },
+  {
+   "tipo": "guia",
+   "nombre": "Cómo Ganar Dinero con tu Moto",
+   "titulo": "Cómo Ganar Dinero con tu Moto · Guía digital en español",
+   "texto": "Reparto, mensajería y clientes propios con números claros. Guía digital en PDF de la colección TrendPulseShop: ingresos extra. Material educativo, sin promesas de resultados. #guiadigital #aprender",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/guias.html?g=ganar-dinero-con-tu-moto&utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-13",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/guias.html",
+   "fecha": "2026-12-13",
+   "n": 27,
+   "id": "mayordomo-2026-12-13-como-ganar-dinero-con-tu-moto",
+   "imagen": "pins/auto/2026-12-13-guia-ganar-dinero-con-tu-moto.png"
   }
  ]
 }
