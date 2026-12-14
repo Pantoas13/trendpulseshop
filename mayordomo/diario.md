@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 14 de diciembre de 2026 · Jornada n.º 29
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Oficina · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-14-top-oficina.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/oficina.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 29 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 69 páginas y 1097 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: ranking de Fotografía y vídeo
+
 ## 13 de diciembre de 2026 · Jornada n.º 28
 
 - 📌 **Pin del día** (guia): Cómo Ganar Dinero con tu Moto · Guía digital en español
