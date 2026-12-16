@@ -1,5 +1,5 @@
 {
- "jornadas": 29,
+ "jornadas": 30,
  "entradas": [
   {
    "tipo": "ranking",
@@ -348,6 +348,18 @@
    "n": 28,
    "id": "mayordomo-2026-12-14-oficina",
    "imagen": "pins/auto/2026-12-14-top-oficina.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Fotografía y vídeo",
+   "titulo": "Los 10 más vendidos en Fotografía y vídeo · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Fotografía y vídeo en Amazon España: SanDisk 128GB Ultra Go Tarjeta…, Tapo C210 - Cámara de Vigilancia…, Fujifilm Instax Mini Brillo y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #fotografiayvideo",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/fotografia-y-video.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-16",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/fotografia-y-video.html",
+   "fecha": "2026-12-16",
+   "n": 29,
+   "id": "mayordomo-2026-12-16-fotografia-y-video",
+   "imagen": "pins/auto/2026-12-16-top-fotografia-y-video.png"
   }
  ]
 }
