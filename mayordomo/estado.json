@@ -1,5 +1,5 @@
 {
- "jornadas": 30,
+ "jornadas": 31,
  "entradas": [
   {
    "tipo": "ranking",
@@ -360,6 +360,18 @@
    "n": 29,
    "id": "mayordomo-2026-12-16-fotografia-y-video",
    "imagen": "pins/auto/2026-12-16-top-fotografia-y-video.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Bricolaje",
+   "titulo": "Los 10 más vendidos en Bricolaje · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Bricolaje en Amazon España: By Amazon Guantes Desechables de…, Tapo P100 - Enchufe Inteligente…, Lepro Linterna LED LE1000 con Zoom… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #bricolaje",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/bricolaje.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-17",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/bricolaje.html",
+   "fecha": "2026-12-17",
+   "n": 30,
+   "id": "mayordomo-2026-12-17-bricolaje",
+   "imagen": "pins/auto/2026-12-17-top-bricolaje.png"
   }
  ]
 }

@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 17 de diciembre de 2026 · Jornada n.º 31
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Bricolaje · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-17-top-bricolaje.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/bricolaje.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 31 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 70 páginas y 1109 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: guía «Duerme Mejor en 21 Días»
+
 ## 16 de diciembre de 2026 · Jornada n.º 30
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Fotografía y vídeo · Amazon España (noviembre 2026)
