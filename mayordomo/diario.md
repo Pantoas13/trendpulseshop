@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 18 de diciembre de 2026 · Jornada n.º 32
+
+- 📌 **Pin del día** (guia): Duerme Mejor en 21 Días · Guía digital en español
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-18-guia-duerme-mejor-en-21-dias.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/guias.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 32 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 70 páginas y 1109 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: ranking de Jardín
+
 ## 17 de diciembre de 2026 · Jornada n.º 31
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Bricolaje · Amazon España (noviembre 2026)

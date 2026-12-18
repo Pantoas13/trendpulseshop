@@ -1,5 +1,5 @@
 {
- "jornadas": 31,
+ "jornadas": 32,
  "entradas": [
   {
    "tipo": "ranking",
@@ -372,6 +372,18 @@
    "n": 30,
    "id": "mayordomo-2026-12-17-bricolaje",
    "imagen": "pins/auto/2026-12-17-top-bricolaje.png"
+  },
+  {
+   "tipo": "guia",
+   "nombre": "Duerme Mejor en 21 Días",
+   "titulo": "Duerme Mejor en 21 Días · Guía digital en español",
+   "texto": "Recupera tu descanso con hábitos simples, sin pastillas. Guía digital en PDF de la colección TrendPulseShop: vida y productividad. Material educativo, sin promesas de resultados. #guiadigital #aprender",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/guias.html?g=duerme-mejor-en-21-dias&utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-18",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/guias.html",
+   "fecha": "2026-12-18",
+   "n": 31,
+   "id": "mayordomo-2026-12-18-duerme-mejor-en-21-dias",
+   "imagen": "pins/auto/2026-12-18-guia-duerme-mejor-en-21-dias.png"
   }
  ]
 }
