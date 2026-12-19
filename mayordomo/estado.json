@@ -1,5 +1,5 @@
 {
- "jornadas": 32,
+ "jornadas": 33,
  "entradas": [
   {
    "tipo": "ranking",
@@ -384,6 +384,18 @@
    "n": 31,
    "id": "mayordomo-2026-12-18-duerme-mejor-en-21-dias",
    "imagen": "pins/auto/2026-12-18-guia-duerme-mejor-en-21-dias.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Jardín",
+   "titulo": "Los 10 más vendidos en Jardín · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Jardín en Amazon España: NOVAR ECOGEL Jeringuilla contra…, S&M 321771 - Kit completo butano…, KROWN - Pack de Cartuchos K-250 de… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #jardin",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/jardin.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-19",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/jardin.html",
+   "fecha": "2026-12-19",
+   "n": 32,
+   "id": "mayordomo-2026-12-19-jardin",
+   "imagen": "pins/auto/2026-12-19-top-jardin.png"
   }
  ]
 }
