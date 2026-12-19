@@ -22,6 +22,12 @@
 <link rel="stylesheet" href="productos.css">
 <link rel="stylesheet" href="../marca/diseno.css">
 <script data-goatcounter="https://trendpulseshop.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+.costos-campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin:16px 0}
+.costos-campos label{display:grid;gap:6px;font-weight:600}
+.costos-campos input{width:100%;padding:10px;font:inherit;color:var(--tp-ink);background:var(--tp-surface);border:1px solid var(--tp-line);border-radius:8px}
+#costos-postres output{display:block;margin:14px 0}
+</style>
 </head>
 <body>
 <a class="skip" href="#contenido">Ir al contenido</a>
@@ -47,6 +53,44 @@
 <h2 id="h-ejemplo-costos">Cómo calcular el costo de cada vaso</h2>
 <p>Supón que preparas 10 porciones. Gastas 24.000 COP en ingredientes, 6.000 COP en envases y 5.000 COP en otros costos del lote. En este ejemplo, cada vaso cuesta <strong>3.500 COP</strong> antes de sumar tu ganancia.</p>
 <p>Suma tus gastos reales, incluida tu mano de obra si corresponde, y divide el total entre las porciones que puedas vender. Si cobras el envío por separado, indícalo al tomar el pedido.</p>
+<form id="costos-postres">
+<div class="costos-campos">
+<label>Costo total del lote (COP)<input name="costo" type="number" min="0" max="1000000000" step="1" value="35000" required></label>
+<label>Porciones que puedes vender<input name="porciones" type="number" min="1" max="100000" step="1" value="10" required></label>
+<label>Precio por porción (COP)<input name="precio" type="number" min="0" max="1000000000" step="1" value="6000" required></label>
+</div>
+<button type="submit" class="btn">Calcular</button>
+<output class="aviso" aria-live="polite"></output>
+</form>
+<noscript><p>El cálculo interactivo requiere JavaScript. Puedes usar el ejemplo de arriba como referencia.</p></noscript>
+<script>
+(() => {
+    const form = document.getElementById("costos-postres");
+    const salida = form.querySelector("output");
+    const numero = new Intl.NumberFormat("es-CO", {maximumFractionDigits: 2});
+    const cop = valor => numero.format(valor) + " COP";
+    function calcular() {
+        if (!form.checkValidity()) return;
+        const costo = form.elements.costo.valueAsNumber;
+        const porciones = form.elements.porciones.valueAsNumber;
+        const precio = form.elements.precio.valueAsNumber;
+        const resultado = precio * porciones - costo;
+        const minimo = precio ? Math.ceil(costo / precio) : null;
+        const equilibrio = costo === 0 ? "El lote tiene costo cero." : minimo === null
+            ? "Con un precio de cero no recuperas el costo."
+            : minimo > porciones
+                ? "No recuperas el costo con este lote al precio indicado."
+                : "Necesitas vender " + numero.format(minimo) + " porciones para cubrir el costo.";
+        salida.textContent = "Costo por porción: " + cop(costo / porciones) + ". " +
+            "Resultado si vendes todo el lote: " + cop(resultado) + ". " + equilibrio;
+    }
+    form.addEventListener("submit", evento => {
+        evento.preventDefault();
+        calcular();
+    });
+    calcular();
+})();
+</script>
 </section>
 <section class="bloque faq" aria-labelledby="h-faq">
 <h2 id="h-faq">Preguntas frecuentes</h2>
