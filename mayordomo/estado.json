@@ -1,5 +1,5 @@
 {
- "jornadas": 33,
+ "jornadas": 34,
  "entradas": [
   {
    "tipo": "ranking",
@@ -396,6 +396,18 @@
    "n": 32,
    "id": "mayordomo-2026-12-19-jardin",
    "imagen": "pins/auto/2026-12-19-top-jardin.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Monitores",
+   "titulo": "Los 10 más vendidos en Monitores · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Monitores en Amazon España: PHILIPS 27E1N1100A Monitor 27…, Lenovo L24-4e - Monitor FHD 23.8\"…, AOC Q27G4ZR Gaming Monitor 27… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #monitores",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/monitores.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-20",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/monitores.html",
+   "fecha": "2026-12-20",
+   "n": 33,
+   "id": "mayordomo-2026-12-20-monitores",
+   "imagen": "pins/auto/2026-12-20-top-monitores.png"
   }
  ]
 }

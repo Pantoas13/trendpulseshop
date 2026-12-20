@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 20 de diciembre de 2026 · Jornada n.º 34
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Monitores · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-20-top-monitores.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/monitores.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 34 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 70 páginas y 1109 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: ranking de Pilas y cargadores
+
 ## 19 de diciembre de 2026 · Jornada n.º 33
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Jardín · Amazon España (noviembre 2026)
