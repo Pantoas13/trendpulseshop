@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 21 de diciembre de 2026 · Jornada n.º 35
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Pilas y cargadores · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-21-top-pilas-y-cargadores.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/pilas-y-cargadores.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 35 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 70 páginas y 1109 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: guía «Ordena tu Caos Digital en 14 Días»
+
 ## 20 de diciembre de 2026 · Jornada n.º 34
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Monitores · Amazon España (noviembre 2026)

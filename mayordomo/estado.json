@@ -1,5 +1,5 @@
 {
- "jornadas": 34,
+ "jornadas": 35,
  "entradas": [
   {
    "tipo": "ranking",
@@ -408,6 +408,18 @@
    "n": 33,
    "id": "mayordomo-2026-12-20-monitores",
    "imagen": "pins/auto/2026-12-20-top-monitores.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Pilas y cargadores",
+   "titulo": "Los 10 más vendidos en Pilas y cargadores · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Pilas y cargadores en Amazon España: Amazon Basics - Paquete de 20…, Amazon Basics - Paquete de 40…, DURACELL 2032 Pilas de Botón de… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #pilasycargadores",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/pilas-y-cargadores.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-21",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/pilas-y-cargadores.html",
+   "fecha": "2026-12-21",
+   "n": 34,
+   "id": "mayordomo-2026-12-21-pilas-y-cargadores",
+   "imagen": "pins/auto/2026-12-21-top-pilas-y-cargadores.png"
   }
  ]
 }
