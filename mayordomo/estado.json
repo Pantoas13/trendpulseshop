@@ -1,5 +1,5 @@
 {
- "jornadas": 35,
+ "jornadas": 36,
  "entradas": [
   {
    "tipo": "ranking",
@@ -420,6 +420,18 @@
    "n": 34,
    "id": "mayordomo-2026-12-21-pilas-y-cargadores",
    "imagen": "pins/auto/2026-12-21-top-pilas-y-cargadores.png"
+  },
+  {
+   "tipo": "guia",
+   "nombre": "Ordena tu Caos Digital en 14 Días",
+   "titulo": "Ordena tu Caos Digital en 14 Días · Guía digital en español",
+   "texto": "Correo, archivos, contraseñas y pendientes bajo control. Guía digital en PDF de la colección TrendPulseShop: vida y productividad. Material educativo, sin promesas de resultados. #guiadigital #aprender",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/guias.html?g=ordena-tu-caos-digital&utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-22",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/guias.html",
+   "fecha": "2026-12-22",
+   "n": 35,
+   "id": "mayordomo-2026-12-22-ordena-tu-caos-digital-en-14-dias",
+   "imagen": "pins/auto/2026-12-22-guia-ordena-tu-caos-digital.png"
   }
  ]
 }
