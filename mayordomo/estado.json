@@ -1,5 +1,5 @@
 {
- "jornadas": 36,
+ "jornadas": 37,
  "entradas": [
   {
    "tipo": "ranking",
@@ -432,6 +432,18 @@
    "n": 35,
    "id": "mayordomo-2026-12-22-ordena-tu-caos-digital-en-14-dias",
    "imagen": "pins/auto/2026-12-22-guia-ordena-tu-caos-digital.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Redes y wifi",
+   "titulo": "Los 10 más vendidos en Redes y wifi · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Redes y wifi en Amazon España: TP-Link RE330 - Repetidor WiFi 5…, TP-Link LS105G - Switch Gigabit de…, TP-Link Archer T3U y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #redesywifi",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/redes-y-wifi.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-23",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/redes-y-wifi.html",
+   "fecha": "2026-12-23",
+   "n": 36,
+   "id": "mayordomo-2026-12-23-redes-y-wifi",
+   "imagen": "pins/auto/2026-12-23-top-redes-y-wifi.png"
   }
  ]
 }

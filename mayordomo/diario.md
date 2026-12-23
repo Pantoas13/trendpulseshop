@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 23 de diciembre de 2026 · Jornada n.º 37
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Redes y wifi · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-23-top-redes-y-wifi.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/redes-y-wifi.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 37 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 71 páginas y 1121 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: ranking de Audio y Hi-Fi
+
 ## 22 de diciembre de 2026 · Jornada n.º 36
 
 - 📌 **Pin del día** (guia): Ordena tu Caos Digital en 14 Días · Guía digital en español
