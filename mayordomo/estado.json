@@ -1,5 +1,5 @@
 {
- "jornadas": 37,
+ "jornadas": 38,
  "entradas": [
   {
    "tipo": "ranking",
@@ -444,6 +444,18 @@
    "n": 36,
    "id": "mayordomo-2026-12-23-redes-y-wifi",
    "imagen": "pins/auto/2026-12-23-top-redes-y-wifi.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Audio y Hi-Fi",
+   "titulo": "Los 10 más vendidos en Audio y Hi-Fi · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Audio y Hi-Fi en Amazon España: Para Mando Samsung Smart TV, Sniokco 10K 8K 4K Cable HDMI 2.1…, UGREEN 8K Cable HDMI 2.1… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #audioyhifi",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/audio-y-hi-fi.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-24",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/audio-y-hi-fi.html",
+   "fecha": "2026-12-24",
+   "n": 37,
+   "id": "mayordomo-2026-12-24-audio-y-hi-fi",
+   "imagen": "pins/auto/2026-12-24-top-audio-y-hi-fi.png"
   }
  ]
 }

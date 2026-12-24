@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 24 de diciembre de 2026 · Jornada n.º 38
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Audio y Hi-Fi · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-24-top-audio-y-hi-fi.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/audio-y-hi-fi.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 38 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 71 páginas y 1121 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: ranking de Instrumentos musicales
+
 ## 23 de diciembre de 2026 · Jornada n.º 37
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Redes y wifi · Amazon España (noviembre 2026)
