@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 25 de diciembre de 2026 · Jornada n.º 39
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Instrumentos musicales · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2026-12-25-top-instrumentos-musicales.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/instrumentos-musicales.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 39 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 71 páginas y 1121 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: guía «Organiza tu Hogar sin Estrés»
+
 ## 24 de diciembre de 2026 · Jornada n.º 38
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Audio y Hi-Fi · Amazon España (noviembre 2026)

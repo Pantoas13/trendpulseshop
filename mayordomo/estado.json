@@ -1,5 +1,5 @@
 {
- "jornadas": 38,
+ "jornadas": 39,
  "entradas": [
   {
    "tipo": "ranking",
@@ -456,6 +456,18 @@
    "n": 37,
    "id": "mayordomo-2026-12-24-audio-y-hi-fi",
    "imagen": "pins/auto/2026-12-24-top-audio-y-hi-fi.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Instrumentos musicales",
+   "titulo": "Los 10 más vendidos en Instrumentos musicales · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Instrumentos musicales en Amazon España: Sony WH-CH520, Auriculares de…, Ernie Ball Regular Slinky, Sony WH-CH720N Auriculares… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #instrumentosmusicales",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/instrumentos-musicales.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-25",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/instrumentos-musicales.html",
+   "fecha": "2026-12-25",
+   "n": 38,
+   "id": "mayordomo-2026-12-25-instrumentos-musicales",
+   "imagen": "pins/auto/2026-12-25-top-instrumentos-musicales.png"
   }
  ]
 }
