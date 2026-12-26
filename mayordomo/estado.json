@@ -1,5 +1,5 @@
 {
- "jornadas": 39,
+ "jornadas": 40,
  "entradas": [
   {
    "tipo": "ranking",
@@ -468,6 +468,18 @@
    "n": 38,
    "id": "mayordomo-2026-12-25-instrumentos-musicales",
    "imagen": "pins/auto/2026-12-25-top-instrumentos-musicales.png"
+  },
+  {
+   "tipo": "guia",
+   "nombre": "Organiza tu Hogar sin Estrés",
+   "titulo": "Organiza tu Hogar sin Estrés · Guía digital en español",
+   "texto": "El método de las 4 cajas y rutinas de 15 minutos. Guía digital en PDF de la colección TrendPulseShop: vida y productividad. Material educativo, sin promesas de resultados. #guiadigital #aprender",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/guias.html?g=organiza-tu-hogar&utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-26",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/guias.html",
+   "fecha": "2026-12-26",
+   "n": 39,
+   "id": "mayordomo-2026-12-26-organiza-tu-hogar-sin-estres",
+   "imagen": "pins/auto/2026-12-26-guia-organiza-tu-hogar.png"
   }
  ]
 }
