@@ -1,5 +1,5 @@
 {
- "jornadas": 41,
+ "jornadas": 42,
  "entradas": [
   {
    "tipo": "ranking",
@@ -492,6 +492,18 @@
    "n": 40,
    "id": "mayordomo-2026-12-27-libros",
    "imagen": "pins/auto/2026-12-27-top-libros.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Accesorios de informática",
+   "titulo": "Los 10 más vendidos en Accesorios de informática · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Accesorios de informática en Amazon España: HP 305 Negro y Tricolor, INIU Cable USB C, Logitech M185 Ratón Inalámbrico y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #accesoriosdeinformatica",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/accesorios-de-informatica.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-28",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/accesorios-de-informatica.html",
+   "fecha": "2026-12-28",
+   "n": 41,
+   "id": "mayordomo-2026-12-28-accesorios-de-informatica",
+   "imagen": "pins/auto/2026-12-28-top-accesorios-de-informatica.png"
   }
  ]
 }
