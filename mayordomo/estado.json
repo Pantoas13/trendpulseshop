@@ -1,5 +1,5 @@
 {
- "jornadas": 42,
+ "jornadas": 43,
  "entradas": [
   {
    "tipo": "ranking",
@@ -504,6 +504,18 @@
    "n": 41,
    "id": "mayordomo-2026-12-28-accesorios-de-informatica",
    "imagen": "pins/auto/2026-12-28-top-accesorios-de-informatica.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Componentes de PC",
+   "titulo": "Los 10 más vendidos en Componentes de PC · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Componentes de PC en Amazon España: UnionSine Disco Duro Externo 500GB…, ARCTIC MX-7 (8 g) - Pasta térmica…, SAMSUNG T7 Shield SSD portátil 1TB y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #componentesdepc",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/componentes-de-pc.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-29",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/componentes-de-pc.html",
+   "fecha": "2026-12-29",
+   "n": 42,
+   "id": "mayordomo-2026-12-29-componentes-de-pc",
+   "imagen": "pins/auto/2026-12-29-top-componentes-de-pc.png"
   }
  ]
 }
