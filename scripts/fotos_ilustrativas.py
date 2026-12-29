@@ -234,6 +234,72 @@ def candidatos(tipos, n):
         print(f"🔎 {tipo}: {len(opciones)} opciones")
 
 
+# ---- Fotos reales del MISMO modelo (scripts/fotos_exactas.json: ASIN -> [búsqueda, regex que debe cumplir el título]) ----
+EXACTAS = RAIZ / "scripts" / "fotos_exactas.json"
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+LIBRE = re.compile(r"^(cc0|public domain|pd|cc by(-sa)? \d)", re.I)  # nada de NC ni ND: la tienda es comercial
+
+
+def _sin_html(t):
+    return html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()[:120]
+
+
+def buscar_commons(consulta):
+    q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+                                "gsrlimit": 30, "gsrsearch": f"{consulta} filetype:bitmap", "prop": "imageinfo",
+                                "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1024})
+    paginas = json.loads(pedir(f"{COMMONS}?{q}")).get("query", {}).get("pages", {}).values()
+    salida = []
+    for p in sorted(paginas, key=lambda x: x.get("index", 99)):
+        ii = (p.get("imageinfo") or [{}])[0]
+        m = {k: v.get("value", "") for k, v in (ii.get("extmetadata") or {}).items()}
+        lic = m.get("LicenseShortName", "")
+        if not LIBRE.match(lic) or (ii.get("width") or 0) < 500 or not ii.get("thumburl"):
+            continue
+        salida.append({"title": p["title"].removeprefix("File:"), "creator": _sin_html(m.get("Artist")), "license": lic,
+                       "license_url": m.get("LicenseUrl") or "https://creativecommons.org/publicdomain/",
+                       "foreign_landing_url": ii.get("descriptionurl"), "url": ii["thumburl"], "id": str(p.get("pageid"))})
+    return salida
+
+
+def buscar_exactas(n):
+    lista = json.loads(EXACTAS.read_text(encoding="utf-8"))
+    base = CANDIDATOS / "exactas"
+    base.mkdir(parents=True, exist_ok=True)
+    for asin, (consulta, patron) in lista.items():
+        rx, opciones, vistos = re.compile(patron, re.I), [], set()
+        for fuente in (buscar_commons, buscar_openverse_sa):
+            try:
+                resultados = fuente(consulta)
+            except Exception as e:
+                print(f"⚠️ {asin}: {fuente.__name__} falló ({e})")
+                continue
+            for r in resultados:
+                titulo = (r.get("title") or "").replace("_", " ")
+                if len(opciones) >= n or titulo.lower() in vistos or not rx.search(titulo):
+                    continue
+                vistos.add(titulo.lower())
+                k = len(opciones) + 1
+                try:
+                    im = Image.open(io.BytesIO(pedir(r["url"], 2))).convert("RGB")
+                except Exception as e:
+                    print(f"   descarga fallida: {e}")
+                    continue
+                # entera sobre blanco: así no se corta el producto
+                im = ImageOps.pad(im, (640, 480), Image.LANCZOS, color="white")
+                im.save(base / f"{asin}-{k}.webp", "WEBP", quality=80, method=6)
+                opciones.append(info_de(r) | {"archivo": f"{asin}-{k}.webp"})
+                time.sleep(0.5)
+            time.sleep(1)
+        (base / f"{asin}.json").write_text(json.dumps(opciones, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"🔎 {asin} {consulta}: {len(opciones)}")
+
+
+def buscar_openverse_sa(consulta):
+    q = urllib.parse.urlencode({"q": consulta, "license": "cc0,pdm,by,by-sa", "mature": "false", "page_size": 20})
+    return [r for r in json.loads(pedir(f"{API}?{q}", 2)).get("results", []) if (r.get("width") or 0) >= 500 and r.get("url")]
+
+
 def elegir(creditos, elecciones):
     nombres = {t: n for t, _, _, n in TIPOS}
     for e in elecciones:
@@ -256,11 +322,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--candidatos", nargs="*", help="tipos (o 'todos') de los que bajar opciones a img/candidatos/")
     ap.add_argument("--n", type=int, default=8, help="opciones por tipo")
+    ap.add_argument("--exactas", action="store_true", help="buscar fotos reales del mismo modelo (img/candidatos/exactas/)")
     ap.add_argument("--elegir", nargs="*", default=[], help="tipo=1,4,6 ... (números de img/candidatos/<tipo>/)")
     ap.add_argument("--quitar", nargs="*", default=[], help="tipos que se quedan sin foto propia")
     ap.add_argument("--limpiar", action="store_true", help="borrar img/candidatos/ al terminar")
     a = ap.parse_args()
     CARPETA.mkdir(parents=True, exist_ok=True)
+    if a.exactas:
+        buscar_exactas(min(a.n, 5))
+        return 0
     creditos = migrar(json.loads(CREDITOS.read_text(encoding="utf-8")) if CREDITOS.exists() else {})
     if a.candidatos:
         tipos = [t for t, _, _, _ in TIPOS] if a.candidatos == ["todos"] else a.candidatos
