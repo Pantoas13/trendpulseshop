@@ -189,3 +189,14 @@ html body .card .picture img.ilustrativa{position:absolute;inset:10px;width:calc
 html body .card:hover .picture img.ilustrativa{transform:scale(1.02);transition:transform .3s ease}
 html body .badge-ilustrativa{position:absolute;left:18px;bottom:18px;z-index:2;background:color-mix(in srgb,var(--tp-surface) 88%,transparent);color:var(--tp-muted);
   font:600 10.5px/1 var(--tp-body);letter-spacing:.02em;padding:5px 8px;border-radius:999px}
+
+/* 13. Fotos reales del mismo modelo (licencia libre): enteras, sin recortar el producto */
+html body .card .picture img.ilustrativa.real{object-fit:contain;background:#fff}
+html body .badge-ilustrativa.real{background:var(--tp-ink);color:var(--tp-bg,#fff)}
+
+/* 14. Portada: destacados y categorías con imagen */
+html body .destacados[hidden]{display:none}
+html body .destacados{margin:28px 0 36px}
+html body .category-grid a{padding:0 0 14px;overflow:hidden;justify-content:flex-start}
+html body .category-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+html body .ia-nota{font-size:12px;color:var(--tp-muted);margin:10px 0 0}

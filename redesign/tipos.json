@@ -498,5 +498,20 @@
   "Ordenadores de sobremesa": "pc",
   "Reacondicionados": "portatil"
  },
- "respaldo": "compras"
+ "respaldo": "compras",
+ "exactas": {
+  "B00BX5FOCK": "exactas/B00BX5FOCK.webp",
+  "B00ZRD99C0": "exactas/B00ZRD99C0.webp",
+  "B015CH1PJU": "exactas/B015CH1PJU.webp",
+  "B07CGPZ3ZQ": "exactas/B07CGPZ3ZQ.webp",
+  "B07GS6ZB7T": "exactas/B07GS6ZB7T.webp",
+  "B08H99BPJN": "exactas/B08H99BPJN.webp",
+  "B0F2NC69KK": "exactas/B0F2NC69KK.webp",
+  "B0F3JR79YY": "exactas/B0F3JR79YY.webp",
+  "B0HCPTNRZJ": "exactas/B0HCPTNRZJ.webp",
+  "B0CG19QXWD": "exactas/B0CG19QXWD.webp",
+  "B0GZP8ZT9R": "exactas/B0GZP8ZT9R.webp",
+  "B098K3H92Z": "exactas/B098K3H92Z.webp",
+  "B004MMG34Y": "exactas/B004MMG34Y.webp"
+ }
 }

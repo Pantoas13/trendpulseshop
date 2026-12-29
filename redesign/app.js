@@ -21,11 +21,17 @@ function selectCategory(category){state.category=category;state.shown=24;$('#cat
 const GIFT_FIRST=['Videojuegos','Dispositivos Amazon','Auriculares y audio portátil','Juguetes','Electrónica','Informática','Belleza','Deporte','Hogar y cocina','Libros','Moda','Móviles y accesorios','Fotografía y vídeo','Instrumentos musicales'];
 const GIFT_LAST=['Alimentación','Bebé','Bricolaje','Coche y moto','Industria y ciencia','Pilas y cargadores','Oficina','Salud','Grandes electrodomésticos','Reacondicionados','Software'];
 function giftRank(p){const i=GIFT_FIRST.indexOf(p.category);if(i>=0)return i;return GIFT_LAST.includes(p.category)?200:100;}
+function destacados(){
+ const reales=['B0HCPTNRZJ','B08H99BPJN','B0F2NC69KK','B0F3JR79YY'].map(id=>state.products.find(p=>p.asin===id)).filter(p=>p&&conFotoReal(p));
+ if(reales.length<4||!$('#destacados'))return;
+ $('#grid-destacados').replaceChildren(...reales.map(makeCard));$('#destacados').hidden=false;
+}
+const conFotoReal=p=>TIPOS&&TIPOS.exactas&&TIPOS.exactas[p.asin]?1:0;
 function matching(){
  const query=normalize(state.query);
  const products=state.products.filter(p=>(!state.savedOnly||saved.has(p.asin))&&(state.category==='Todas'||(state.category==='Tecnología'?technology.includes(p.category):p.category===state.category))&&(!query||normalize(p.title+' '+p.category).includes(query)));
  if(state.sort==='title') products.sort((a,b)=>a.title.localeCompare(b.title,'es'));
- else if(state.category==='Todas'&&!query) products.sort((a,b)=>giftRank(a)-giftRank(b)||(a.rank||99)-(b.rank||99));
+ else if(state.category==='Todas'&&!query) products.sort((a,b)=>conFotoReal(b)-conFotoReal(a)||giftRank(a)-giftRank(b)||(a.rank||99)-(b.rank||99));
  return products;
 }
 
@@ -60,6 +66,8 @@ function categoryArt(category){
 let TIPOS=null;
 function tipoDe(product){
  if(!TIPOS)return null;
+ const exacta=TIPOS.exactas&&TIPOS.exactas[product.asin];
+ if(exacta)return {real:true,nombre:product.title,archivo:exacta};
  const buscar=n=>TIPOS.tipos.find(x=>x.tipo===n);
  let t=TIPOS.tipos.find(x=>x.rx.test(product.title));
  if(!t||!t.fotos||!t.fotos.length){const c=TIPOS.categorias[product.category];t=c?buscar(c):null;}
@@ -76,7 +84,7 @@ function makeCard(product){
  const icon=document.createElement('img');icon.src=categoryArt(product.category);icon.alt='';icon.width=96;icon.height=96;icon.className='cat-art';icon.setAttribute('aria-hidden','true');const brand=document.createElement('span');brand.className='ph-brand';brand.textContent=(product.title.split(/[\s,–-]+/)[0]||'').slice(0,18);fallback.style.setProperty('--tint',(ART_MAP[product.category]||['','#0A3DFF'])[1]);fallback.append(icon,brand);picture.append(fallback);
  const src=imageURL(product.img);
  if(src){ const img=document.createElement('img');img.src=src;img.alt=product.title;img.loading='lazy';img.width=400;img.height=300;img.addEventListener('load',()=>{fallback.hidden=true;});img.addEventListener('error',()=>{img.remove();fallback.hidden=false;});picture.append(img); }
- else { const tipo=tipoDe(product); if(tipo){ const img=document.createElement('img');img.className='ilustrativa';img.src=new URL('../img/tipos/'+tipo.archivo,scriptURL).href;img.alt='Imagen ilustrativa de '+tipo.nombre;img.loading='lazy';img.width=640;img.height=480;img.addEventListener('load',()=>{fallback.hidden=true;});img.addEventListener('error',()=>{img.remove();fallback.hidden=false;badge.remove();});const badge=document.createElement('span');badge.className='badge-ilustrativa';badge.textContent='Imagen ilustrativa';picture.append(img,badge);} }
+ else { const tipo=tipoDe(product); if(tipo){ const img=document.createElement('img');img.className='ilustrativa';img.src=new URL('../img/tipos/'+tipo.archivo,scriptURL).href;img.alt=tipo.real?'Foto real: '+tipo.nombre:'Imagen ilustrativa de '+tipo.nombre;if(tipo.real)img.classList.add('real');img.loading='lazy';img.width=640;img.height=480;img.addEventListener('load',()=>{fallback.hidden=true;});img.addEventListener('error',()=>{img.remove();fallback.hidden=false;badge.remove();});const badge=document.createElement('span');badge.className='badge-ilustrativa';badge.textContent=tipo.real?'Foto real del modelo':'Imagen ilustrativa';if(tipo.real)badge.classList.add('real');picture.append(img,badge);} }
  const favorite=document.createElement('button');favorite.className='favorite';favorite.textContent=saved.has(product.asin)?'♥':'♡';favorite.setAttribute('aria-pressed',String(saved.has(product.asin)));favorite.setAttribute('aria-label','Guardar '+product.title);favorite.addEventListener('click',()=>{saved.has(product.asin)?saved.delete(product.asin):saved.add(product.asin);updateSaved();render();});
  const visual=document.createElement('div');visual.className='visual';visual.append(picture,favorite);
  const body=document.createElement('div');body.className='card-body';const category=document.createElement('span');category.className='cat';category.textContent=product.category;
@@ -116,7 +124,7 @@ fetch(new URL('tipos.json',scriptURL)).then(r=>r.ok?r.json():null).catch(()=>nul
  state.products=[...byASIN.values()];$('#updated').textContent=data.updated;
  $('#feed-status').textContent=official.length?`${official.length} productos con foto oficial de Amazon. Imágenes actualizadas: ${new Date(officialDate).toLocaleString('es-ES')}.`:'Consulta las fotos reales en la ficha de Amazon de cada producto.';
  const group=document.createElement('option');group.value='Tecnología';group.textContent='Tecnología (todas)';$('#category').append(group);
- [...new Set(state.products.map(p=>p.category))].sort((a,b)=>a.localeCompare(b,'es')).forEach(category=>{const option=document.createElement('option');option.value=category;option.textContent=category;$('#category').append(option);});$('#category').value=state.category;render();
+ [...new Set(state.products.map(p=>p.category))].sort((a,b)=>a.localeCompare(b,'es')).forEach(category=>{const option=document.createElement('option');option.value=category;option.textContent=category;$('#category').append(option);});$('#category').value=state.category;render();destacados();
  // Never keep displaying cached API image URLs beyond their 24-hour lifetime.
  if(official.length)setTimeout(()=>{state.products=state.products.map(p=>({...p,img:null}));$('#feed-status').textContent='Consulta las fotos actuales en Amazon.';render();},Math.max(0,24*60*60*1000-(Date.now()-officialDate)));
 }).catch(()=>{$('#status').textContent='No se ha podido cargar el catálogo. Recarga la página para intentarlo de nuevo.';});
