@@ -200,3 +200,7 @@ html body .destacados{margin:28px 0 36px}
 html body .category-grid a{padding:0 0 14px;overflow:hidden;justify-content:flex-start}
 html body .category-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 html body .ia-nota{font-size:12px;color:var(--tp-muted);margin:10px 0 0}
+
+/* 15. Compartir una guía */
+html body a.compartir{display:inline-flex;align-items:center;min-height:44px;margin:14px 0 6px;padding:0 18px;border:1px solid var(--tp-ink);border-radius:999px;color:var(--tp-ink);font-weight:600;font-size:15px;text-decoration:none}
+html body a.compartir:hover{background:var(--tp-ink);color:var(--tp-bg)}

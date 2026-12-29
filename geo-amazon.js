@@ -143,3 +143,36 @@
 
   window.TrendPulseGeo = { pais: country, tienda: store };
 })();
+
+/* Medición sin cookies (GoatCounter) de los clics a Amazon, y botón para compartir las guías */
+(function () {
+  function contar(ruta, titulo) {
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: ruta, title: titulo, event: true }); } catch (e) {}
+  }
+  var pagina = (location.pathname.split('/').slice(-2).join('/').replace(/^(trendpulseshop)?\//, '').replace(/\.html$/, '')) || 'portada';
+  function clic(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="amazon."]') : null;
+    if (!a) return;
+    var m = /\/dp\/([A-Z0-9]{10})/.exec(a.href);
+    contar('amazon/' + pagina + '/' + (m ? m[1] : 'otro'), 'Clic a Amazon');
+  }
+  document.addEventListener('click', clic);
+  document.addEventListener('auxclick', clic);
+
+  function compartir() {
+    var h1 = document.querySelector('main h1');
+    if (!h1 || !/^(regalos|propositos|amigo|gta|mejores)-/.test(pagina)) return;
+    var canon = document.querySelector('link[rel=canonical]');
+    var url = (canon ? canon.href : location.href.split(/[?#]/)[0]) + '?utm_source=whatsapp&utm_medium=compartir';
+    var a = document.createElement('a');
+    a.className = 'compartir';
+    a.href = 'https://wa.me/?text=' + encodeURIComponent(h1.textContent.trim() + '\n' + url);
+    a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Enviar esta guía por WhatsApp';
+    a.addEventListener('click', function () { contar('compartir/' + pagina, 'Compartir por WhatsApp'); });
+    var antes = document.querySelector('main .quick, main .rank, main .tablewrap, main .grid');
+    var ancla = antes && antes.previousElementSibling && /^H2$/.test(antes.previousElementSibling.tagName) ? antes.previousElementSibling : antes;
+    if (ancla) ancla.parentNode.insertBefore(a, ancla); else h1.parentNode.insertBefore(a, h1.nextSibling);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', compartir); else compartir();
+})();

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Buscador de regalos: el regalo perfecto en 30 segundos · TrendPulseShop</title>
-<meta name="description" content="Responde 3 preguntas (para quién, qué le gusta y cuánto quieres gastar) y descubre los regalos más vendidos de Amazon España que encajan. Ideas para Navidad, Black Friday y amigo invisible 2026.">
+<meta name="description" content="Responde 3 preguntas (para quién, qué le gusta y cuánto quieres gastar) y descubre los regalos más vendidos de Amazon España que encajan. Ideas para Reyes, cumpleaños y amigo invisible.">
 <link rel="canonical" href="https://pantoas13.github.io/trendpulseshop/buscador-regalos.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="¿No sabes qué regalar? Encuentra el regalo perfecto en 30 segundos">
@@ -111,7 +111,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
     <h2>Cómo funciona el buscador de regalos</h2>
     <p>Usamos el ranking de los productos más vendidos de Amazon España, categoría por categoría. Según para quién es el regalo, lo que le gusta y tu presupuesto, te mostramos los que mejor encajan, empezando por los más vendidos.</p>
     <h3>¿Los precios son los de hoy?</h3>
-    <p>No. Los precios son aproximados y se consultaron el __FECHA__. El precio actual y las ofertas del día (Black Friday, Cyber Monday) se ven siempre en la ficha de Amazon.</p>
+    <p>No. Los precios son aproximados y se consultaron el __FECHA__. El precio actual y las ofertas del día se ven siempre en la ficha de Amazon.</p>
     <h3>¿Sirve para el amigo invisible?</h3>
     <p>Sí. Elige «Amigo / amigo invisible», marca el presupuesto acordado y pulsa «Sorpréndeme» si no conoces bien sus gustos.</p>
   </section>
@@ -264,7 +264,7 @@ function card(p, star){
   a.querySelector(".ic").textContent = D.i[p.cat] || "🎁";
   a.querySelector(".tg").textContent = `Nº ${p.rank} en ${p.cat}`;
   a.querySelector("b").textContent = t;
-  a.querySelector(".pr").innerHTML = `≈ ${p.price.toFixed(2).replace(".", ",")} € <small>aprox.</small>`;
+  a.querySelector(".pr").innerHTML = "<small>Precio de hoy en Amazon</small>";
   return a;
 }
 

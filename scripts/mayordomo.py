@@ -160,7 +160,7 @@ CABECERA = """<!doctype html>
 {jsonld}<link rel="stylesheet" href="top.css">
 <link rel="stylesheet" href="../marca/diseno.css"><script data-goatcounter="https://trendpulseshop.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body>
 <div class="ribbon">{marca} · Descubre buenas compras · Compra en Amazon.es</div>
-<header><div class="w"><a class="logo" href="../"><span aria-hidden="true">↗</span>{marca}</a><nav aria-label="Secciones"><a href="../">Catálogo</a><a href="./">Rankings</a><a href="../buscador-regalos.html">Ideas de regalo</a><a href="../guias.html">Guías</a></nav></div></header>
+<header><div class="w"><a class="logo" href="../"><span aria-hidden="true">↗</span>{marca}</a><nav aria-label="Secciones"><a href="../">Catálogo</a><a href="./">Rankings</a><a href="../buscador-regalos.html">Ideas de regalo</a><a href="../guias-compra.html">Guías</a></nav></div></header>
 <main class="w">
 """
 PIE = """</main>
