@@ -463,6 +463,10 @@ def avisar():
             continue
         host = raiz.split("/")[2]
         urls = [raiz + "top/", raiz + "feed.xml"]
+        # Páginas propias con cambios en los últimos 3 días, según el sitemap
+        limite = (dt.date.today() - dt.timedelta(days=3)).isoformat()
+        mapa = SITEMAP.read_text(encoding="utf-8")
+        urls += [u for u, f in re.findall(r"<loc>([^<]+)</loc><lastmod>([\d-]+)", mapa) if f >= limite and u not in urls]
         if ultimo.get("pagina"):
             urls.append(ultimo["pagina"].replace(BASE, raiz))
         cuerpo = json.dumps({"host": host, "key": CLAVE_INDEXNOW, "keyLocation": f"{raiz}{CLAVE_INDEXNOW}.txt",
