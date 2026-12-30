@@ -1,5 +1,5 @@
 {
- "jornadas": 43,
+ "jornadas": 44,
  "entradas": [
   {
    "tipo": "ranking",
@@ -516,6 +516,18 @@
    "n": 42,
    "id": "mayordomo-2026-12-29-componentes-de-pc",
    "imagen": "pins/auto/2026-12-29-top-componentes-de-pc.png"
+  },
+  {
+   "tipo": "guia",
+   "nombre": "Inglés para el Trabajo",
+   "titulo": "Inglés para el Trabajo · Guía digital en español",
+   "texto": "Reuniones, correos y presentaciones en 6 semanas. Guía digital en PDF de la colección TrendPulseShop: vida y productividad. Material educativo, sin promesas de resultados. #guiadigital #aprender",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/guias.html?g=ingles-para-el-trabajo&utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-30",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/guias.html",
+   "fecha": "2026-12-30",
+   "n": 43,
+   "id": "mayordomo-2026-12-30-ingles-para-el-trabajo",
+   "imagen": "pins/auto/2026-12-30-guia-ingles-para-el-trabajo.png"
   }
  ]
 }
