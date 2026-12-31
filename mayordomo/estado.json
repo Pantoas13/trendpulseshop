@@ -1,5 +1,5 @@
 {
- "jornadas": 44,
+ "jornadas": 45,
  "entradas": [
   {
    "tipo": "ranking",
@@ -528,6 +528,18 @@
    "n": 43,
    "id": "mayordomo-2026-12-30-ingles-para-el-trabajo",
    "imagen": "pins/auto/2026-12-30-guia-ingles-para-el-trabajo.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Electrónica para coche",
+   "titulo": "Los 10 más vendidos en Electrónica para coche · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Electrónica para coche en Amazon España: INIU Cargador Coche 60W, Miracase Soporte Movil Coche, GRIFEMA Soporte Móvil para Coche y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #electronicaparacoche",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/electronica-para-coche.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2026-12-31",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/electronica-para-coche.html",
+   "fecha": "2026-12-31",
+   "n": 44,
+   "id": "mayordomo-2026-12-31-electronica-para-coche",
+   "imagen": "pins/auto/2026-12-31-top-electronica-para-coche.png"
   }
  ]
 }
