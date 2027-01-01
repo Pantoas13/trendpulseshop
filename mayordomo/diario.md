@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 1 de enero de 2027 · Jornada n.º 46
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Impresoras · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2027-01-01-top-impresoras.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/impresoras.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 40 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 74 páginas y 1132 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: ranking de Grandes electrodomésticos
+
 ## 31 de diciembre de 2026 · Jornada n.º 45
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Electrónica para coche · Amazon España (noviembre 2026)

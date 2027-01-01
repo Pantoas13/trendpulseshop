@@ -1,5 +1,5 @@
 {
- "jornadas": 45,
+ "jornadas": 46,
  "entradas": [
   {
    "tipo": "ranking",
@@ -540,6 +540,18 @@
    "n": 44,
    "id": "mayordomo-2026-12-31-electronica-para-coche",
    "imagen": "pins/auto/2026-12-31-top-electronica-para-coche.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Impresoras",
+   "titulo": "Los 10 más vendidos en Impresoras · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Impresoras en Amazon España: HP 305 Negro y Tricolor, HP 305 Negro, 3YM61AE, Cartucho…, HP 305XL Negro, Cartucho de Tinta… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #impresoras",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/impresoras.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2027-01-01",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/impresoras.html",
+   "fecha": "2027-01-01",
+   "n": 45,
+   "id": "mayordomo-2027-01-01-impresoras",
+   "imagen": "pins/auto/2027-01-01-top-impresoras.png"
   }
  ]
 }
