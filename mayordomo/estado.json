@@ -1,5 +1,5 @@
 {
- "jornadas": 46,
+ "jornadas": 47,
  "entradas": [
   {
    "tipo": "ranking",
@@ -552,6 +552,18 @@
    "n": 45,
    "id": "mayordomo-2027-01-01-impresoras",
    "imagen": "pins/auto/2027-01-01-top-impresoras.png"
+  },
+  {
+   "tipo": "ranking",
+   "nombre": "Grandes electrodomésticos",
+   "titulo": "Los 10 más vendidos en Grandes electrodomésticos · Amazon España (noviembre 2026)",
+   "texto": "Lo que más se compra ahora en Grandes electrodomésticos en Amazon España: Rayen accesorio de lavado, NIUXX Kit de Unión Universal para…, Cecotec Vinoteca 6 Botellas Bolero… y 7 más. Ranking completo y precio de hoy en el enlace. Contiene enlaces de afiliado. #publicidad #amazonespaña #grandeselectrodomesticos",
+   "enlace": "https://pantoas13.github.io/trendpulseshop/top/grandes-electrodomesticos.html?utm_source=pinterest&utm_medium=social&utm_campaign=mayordomo&utm_content=2027-01-02",
+   "pagina": "https://pantoas13.github.io/trendpulseshop/top/grandes-electrodomesticos.html",
+   "fecha": "2027-01-02",
+   "n": 46,
+   "id": "mayordomo-2027-01-02-grandes-electrodomesticos",
+   "imagen": "pins/auto/2027-01-02-top-grandes-electrodomesticos.png"
   }
  ]
 }

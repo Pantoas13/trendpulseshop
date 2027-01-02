@@ -2,6 +2,18 @@
 
 Lo que hizo cada día, lo más reciente arriba.
 
+## 2 de enero de 2027 · Jornada n.º 47
+
+- 📌 **Pin del día** (ranking): Los 10 más vendidos en Grandes electrodomésticos · Amazon España (noviembre 2026)
+  - Imagen: https://pantoas13.github.io/trendpulseshop/pins/auto/2027-01-02-top-grandes-electrodomesticos.png
+  - Lleva a: https://pantoas13.github.io/trendpulseshop/top/grandes-electrodomesticos.html
+- 📄 Rankings al día: 45 categorías (catálogo del 15/11/2026)
+- 📰 Feed RSS: 40 pines publicados en https://pantoas13.github.io/trendpulseshop/feed.xml
+- 🔎 Revisión: 74 páginas y 1132 enlaces a Amazon comprobados
+- ✅ Todos los enlaces a Amazon llevan tu código de afiliado
+- ✅ Sin enlaces internos rotos
+- ⏭️ Mañana: guía «Soldadura desde Cero»
+
 ## 1 de enero de 2027 · Jornada n.º 46
 
 - 📌 **Pin del día** (ranking): Los 10 más vendidos en Impresoras · Amazon España (noviembre 2026)
